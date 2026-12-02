@@ -1,0 +1,9 @@
+Coloque aqui as fotos do estúdio e dos trabalhos.
+
+Depois, aponte para elas nos arquivos de src/data/ usando o caminho a partir desta pasta.
+Exemplo: uma foto salva como public/fotos/trancas-1.jpg vira "/fotos/trancas-1.jpg".
+
+Dicas:
+- Prefira .jpg ou .webp, com no máximo ~1600px no lado maior (carrega mais rápido).
+- Para o portfólio, fotos na vertical (4:5) ficam melhores.
+- Enquanto uma foto não for definida, a página mostra um quadro com o nome do que deve entrar ali.

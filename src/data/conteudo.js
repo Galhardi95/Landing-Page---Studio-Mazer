@@ -35,19 +35,19 @@ export const servicos = [
     nome: 'Tranças',
     descricao: 'Frontais, laterais, tiara, bubble, desenhadas e cabeça inteira, com acessórios inclusos.',
     preco: 'A partir de R$ 35',
-    foto: f('tranca-tiara-2'),
+    foto: f('tranca-tiara-1'),
   },
   {
     nome: 'Penteados',
     descricao: 'Babyliss, semipresos e presos, adaptados ao formato do rosto e à ocasião.',
     preco: 'A partir de R$ 70',
-    foto: f('preso-1'),
+    foto: f('preso-3'),
   },
   {
     nome: 'Design de Sobrancelha',
     descricao: 'Técnicas personalizadas, com ou sem henna, respeitando o desenho natural.',
     preco: 'A partir de R$ 40',
-    foto: f('sobrancelha-henna-1'),
+    foto: f('sobrancelha-1'),
   },
   {
     nome: 'Cílios',
@@ -78,7 +78,7 @@ export const portfolio = [
 
   { id: '3-trancas', categoria: 'trancas', titulo: '3 Tranças', preco: 40,
     descricao: `Três tranças frontais simples e delicadas. ${acessorios(2)}`,
-    fotos: varias('3-trancas', 2) },
+    fotos: varias('3-trancas', 3) },
 
   { id: '4-trancas', categoria: 'trancas', titulo: '4 Tranças', preco: 50,
     descricao: `Quatro tranças frontais simples e delicadas. ${acessorios(2)}`,
@@ -86,7 +86,7 @@ export const portfolio = [
 
   { id: '5-6-trancas', categoria: 'trancas', titulo: '5 e 6 Tranças', preco: 65,
     descricao: `De 5 a 6 tranças frontais simples e delicadas. ${acessorios(4)}`,
-    fotos: varias('5-6-trancas', 2) },
+    fotos: varias('5-6-trancas', 3) },
 
   { id: 'tranca-lateral', categoria: 'trancas', titulo: 'Trança Lateral', preco: 45,
     descricao: `De 2 a 4 tranças laterais simples e delicadas. ${acessorios(3)}`,
@@ -94,7 +94,7 @@ export const portfolio = [
 
   { id: 'embutidas', categoria: 'trancas', titulo: 'Embutidas', preco: 55,
     descricao: `Tranças boxeadoras ou embutidas, delicadas. ${acessorios(4)}`,
-    fotos: varias('embutidas', 2) },
+    fotos: varias('embutidas', 3) },
 
   { id: 'tranca-tiara', categoria: 'trancas', titulo: 'Trança Tiara', preco: 70,
     descricao: `Tiara de 6 a 8 tranças frontais. ${acessorios(6)}`,
@@ -106,9 +106,10 @@ export const portfolio = [
 
   { id: 'tranca-desenhada', categoria: 'trancas', titulo: 'Trança Desenhada', preco: 90,
     descricao: 'Tranças desenhadas e delicadas, com todos os acessórios inclusos.',
-    fotos: [f('tranca-desenhada-1'), c('tranca-desenhada-2')] },
+    fotos: varias('tranca-desenhada', 2)},
 
   { id: 'tranca-cabeca-inteira', categoria: 'trancas', titulo: 'Trança Cabeça Inteira', preco: 100,
+    // posicaoCapa: "bottom",
     descricao: 'Tranças delicadas ou desenhadas na cabeça inteira, com todos os acessórios inclusos.',
     fotos: varias('tranca-cabeca-inteira', 4) },
 
@@ -132,7 +133,7 @@ export const portfolio = [
 
   { id: 'sobrancelha-henna', categoria: 'sobrancelha', titulo: 'Design de Sobrancelha com Henna', preco: 45,
     descricao: 'Design personalizado com henna para valorizar ainda mais o olhar, com resultado harmônico, suave e natural.',
-    fotos: varias('sobrancelha-henna', 3) },
+    fotos: varias('sobrancelha-henna', 2) },
 
   // ---------- Cílios ----------
   { id: 'cilios-tufo', categoria: 'cilios', titulo: 'Cílios em Tufo', preco: 55,

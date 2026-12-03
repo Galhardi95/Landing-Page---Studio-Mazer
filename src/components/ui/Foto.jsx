@@ -1,10 +1,22 @@
 /**
  * Mostra a foto se `src` estiver preenchido; senão, um quadro com a descrição
- * do que deve entrar ali (útil enquanto as fotos reais não chegam).
+ * do que deve entrar ali.
+ *
+ * ajuste:  'cover'   preenche o quadro cortando o que sobra (padrão)
+ *          'contain' mostra a foto inteira, sem cortar
+ * posicao: qual parte fica visível quando corta: 'top', 'center', 'bottom', '50% 20%'...
  */
-export default function Foto({ src, alt, className = '', escuro = false }) {
+export default function Foto({ src, alt, className = '', escuro = false, ajuste = 'cover', posicao = 'center' }) {
   if (src) {
-    return <img src={src} alt={alt} loading="lazy" className={`object-cover ${className}`} />
+    return (
+      <img
+        src={src}
+        alt={alt}
+        loading="lazy"
+        style={{ objectPosition: posicao }}
+        className={`${ajuste === 'contain' ? 'object-contain' : 'object-cover'} ${className}`}
+      />
+    )
   }
 
   return (

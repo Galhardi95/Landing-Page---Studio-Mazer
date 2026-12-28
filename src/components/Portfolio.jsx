@@ -159,7 +159,7 @@ export default function Portfolio() {
                 <p className="text-texto">{aberto.descricao}</p>
               </div>
               <Botao href={linkWhatsapp(`Olá, Duda! Vim pelo site e gostaria de agendar:
-                 ${aberto.titulo} (${formatarPreco(aberto.preco)}).`)} className="self-start">
+                 ${aberto.titulo}.`)} className="self-start">
                 <IconeWhatsapp /> Agendar este serviço
               </Botao>
               <button

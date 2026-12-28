@@ -8,7 +8,7 @@ const links = [
   { href: '#servicos', texto: 'Serviços' },
   { href: '#portfolio', texto: 'Portfólio' },
   { href: '#orientacoes', texto: 'Orientações' },
-  { href: '#curso', texto: 'Curso' },
+  // { href: '#curso', texto: 'Curso' },
   { href: '#contato', texto: 'Contato' },
 ]
 

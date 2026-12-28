@@ -185,11 +185,11 @@ export const depoimentos = [
   { foto: d(8), texto: 'Dudaaaaa, o penteado ficou perfeitoooo! Exatamente como eu queria, durou até a hora que tirei pra lavar a cabeça. Eu amei muito, ficou muito lindo nas fotos.' },
   { foto: d(5), texto: 'Menina, eu tô usando a minha até agora, todo mundo elogiou! Você arrasa, vou fazer mais vezes com certeza!' },
   { foto: d(10), texto: 'Duda, bom dia! Feedback sobre o penteado: arrasou. Ficou lindo, e praticamente intacto até o final, ainda mais pelo tempo que estava. Com toda certeza que quando precisar irei entrar em contato.' },
-  { foto: d(6), texto: 'Só para enaltecer o trabalho da @_studiomazer, que fez essas trancinhas na sexta e elas seguem intactas.' },
+  // { foto: d(6), texto: 'Só para enaltecer o trabalho da @_studiomazer, que fez essas trancinhas na sexta e elas seguem intactas.' },
   { foto: d(1), texto: 'Amo e não troco por nada seu trabalho, Duda. Obrigada.' },
   { foto: d(4), texto: 'Só pra te agradecer. Eu ameeeei demais.' },
   { foto: d(7), texto: 'Eu amei! Você arrasa demais, todo mundo elogiou!' },
-  { foto: d(3), texto: 'Ameiii. Todo mundo elogiou. Parabéns pelo excelente trabalho.' },
+  // { foto: d(3), texto: 'Ameiii. Todo mundo elogiou. Parabéns pelo excelente trabalho.' },
   { foto: d(9), texto: 'Oie, boa tarde! Passando para agradecer pelo seu trabalho, ficou maravilhoso!' },
   { foto: d(2), texto: 'A melhor de todas.' },
 ]

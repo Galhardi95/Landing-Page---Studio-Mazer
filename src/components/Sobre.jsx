@@ -23,9 +23,9 @@ export default function Sobre() {
               <p className="text-texto">{texto}</p>
             </Revelar>
           ))}
-          <Revelar atraso={0.4} className="mt-3 flex flex-wrap gap-10 border-t border-linha pt-6">
-            {sobre.destaques.map((d) => (
-              <div key={d.rotulo} className="flex flex-col">
+          <Revelar atraso={0.4} className="mt-3 flex flex-wrap justify-center gap-20 border-t border-linha pt-6">
+              {sobre.destaques.map((d) => (
+                <div key={d.rotulo} className="flex flex-col items-center text-center">
                 <span className="font-serif text-4xl text-dourado-escuro">{d.valor}</span>
                 <span className="text-sm text-texto-claro">{d.rotulo}</span>
               </div>

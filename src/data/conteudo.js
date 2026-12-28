@@ -176,9 +176,20 @@ export const protocolo = [
   { titulo: 'Atrasos', texto: 'Atrasos acima de 10 minutos cancelam o horário automaticamente, para manter a qualidade e o compromisso com todas as clientes.' },
 ]
 
-// Use depoimentos reais de clientes (por exemplo, dos destaques "Clientes" do Instagram).
+// Depoimentos: prints reais de clientes (Instagram/WhatsApp), em public/fotos/depoimentos/.
+// `texto` é a transcrição do print: não aparece na tela, mas é lido pelo leitor de tela
+// do celular (acessibilidade) e pelo Google. Para tirar um depoimento, apague a linha.
+const d = (n) => `${import.meta.env.BASE_URL}fotos/depoimentos/depoimento-${n}.jpg`
+
 export const depoimentos = [
-  { texto: '[Depoimento real de uma cliente]', cliente: '[Nome da cliente]', servico: 'Tranças' },
-  { texto: '[Depoimento real de uma cliente]', cliente: '[Nome da cliente]', servico: 'Penteado' },
-  { texto: '[Depoimento real de uma cliente]', cliente: '[Nome da cliente]', servico: 'Sobrancelha' },
+  { foto: d(8), texto: 'Dudaaaaa, o penteado ficou perfeitoooo! Exatamente como eu queria, durou até a hora que tirei pra lavar a cabeça. Eu amei muito, ficou muito lindo nas fotos.' },
+  { foto: d(5), texto: 'Menina, eu tô usando a minha até agora, todo mundo elogiou! Você arrasa, vou fazer mais vezes com certeza!' },
+  { foto: d(10), texto: 'Duda, bom dia! Feedback sobre o penteado: arrasou. Ficou lindo, e praticamente intacto até o final, ainda mais pelo tempo que estava. Com toda certeza que quando precisar irei entrar em contato.' },
+  { foto: d(6), texto: 'Só para enaltecer o trabalho da @_studiomazer, que fez essas trancinhas na sexta e elas seguem intactas.' },
+  { foto: d(1), texto: 'Amo e não troco por nada seu trabalho, Duda. Obrigada.' },
+  { foto: d(4), texto: 'Só pra te agradecer. Eu ameeeei demais.' },
+  { foto: d(7), texto: 'Eu amei! Você arrasa demais, todo mundo elogiou!' },
+  { foto: d(3), texto: 'Ameiii. Todo mundo elogiou. Parabéns pelo excelente trabalho.' },
+  { foto: d(9), texto: 'Oie, boa tarde! Passando para agradecer pelo seu trabalho, ficou maravilhoso!' },
+  { foto: d(2), texto: 'A melhor de todas.' },
 ]

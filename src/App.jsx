@@ -21,7 +21,7 @@ export default function App() {
         <Servicos />
         <Portfolio />
         <Orientacoes />
-        <Curso />
+        {/* <Curso /> */}
         <Depoimentos />
         <Contato />
       </main>

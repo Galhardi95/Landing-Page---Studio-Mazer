@@ -90,7 +90,7 @@ export const portfolio = [
 
   { id: 'tranca-lateral', categoria: 'trancas', titulo: 'Trança Lateral', preco: 45,
     descricao: `De 2 a 4 tranças laterais simples e delicadas. ${acessorios(3)}`,
-    fotos: varias('tranca-lateral', 5) },
+    fotos: varias('tranca-lateral', 4) },
 
   { id: 'embutidas', categoria: 'trancas', titulo: 'Embutidas', preco: 55,
     descricao: `Tranças boxeadoras ou embutidas, delicadas. ${acessorios(4)}`,
@@ -120,7 +120,7 @@ export const portfolio = [
 
   { id: 'semipreso', categoria: 'penteados', titulo: 'Penteados Semipresos', preco: 120,
     descricao: 'Visual delicado e elegante que valoriza os traços do rosto. Também pode ser feito solto, finalizado com babyliss (efeito romântico) ou com escova lisa (visual clássico e alinhado).',
-    fotos: varias('semipreso', 6) },
+    fotos: varias('semipreso', 4) },
 
   { id: 'preso', categoria: 'penteados', titulo: 'Penteados Presos', preco: 160,
     descricao: 'Para quem busca sofisticação: valoriza o rosto e os traços naturais com um visual refinado e atemporal. Ponytail, coque e outros estilos, adaptados ao formato do rosto e à ocasião.',

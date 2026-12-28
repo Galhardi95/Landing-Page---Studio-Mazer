@@ -7,11 +7,11 @@ export const estudio = {
   dona: 'Maria Eduarda',
   cidade: 'Ribeirão Preto · SP',
   endereco: 'Rua Elias Farah Badrah, 310 - Nova Ribeirânia',
-  horarios: 'Segunda á Segunda - 24Hrs por dia',
+  horarios: 'Terça a Sábado - 08 a 19 Hrs',
 
   // Número com DDI + DDD, só dígitos. Ex.: 5516999999999
   whatsapp: '5516996494395',
-  mensagemWhatsapp: 'Olá, Duda! Vim pelo site e gostaria de agendar um horário.',
+  mensagemWhatsapp: 'Olá, Duda! Vim pelo site e gostaria de agendar um horário.\n',
 
   instagram: { usuario: '@_studiomazer', url: 'https://www.instagram.com/_studiomazer/' },
   tiktok: { usuario: '@dudsmazer', url: 'https://www.tiktok.com/@dudsmazer' },

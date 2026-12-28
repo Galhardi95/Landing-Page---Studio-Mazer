@@ -24,12 +24,6 @@ Para gerar a versão final otimizada: `npm run build` (sai na pasta `dist/`).
 | Ordem das seções                       | `src/App.jsx`                 |
 | Visual de uma seção                    | `src/components/<Seção>.jsx`  |
 
-Tudo que está entre `[colchetes]` ainda precisa ser preenchido.
-
-As fotos originais ficam em `public/fotos/servicos/`. Os recortes do catálogo do Canva (baixa resolução) ficam em `public/fotos/catalogo/` e só são usados onde ainda falta foto original.
-Para trocar por fotos originais, salve com o **mesmo nome de arquivo** (ex.: `tranca-tiara-1.jpg`) e pronto.
-Para mudar um preço ou descrição, edite o item na lista `portfolio` de `src/data/conteudo.js`.
-
 ## Estrutura
 
 ```
